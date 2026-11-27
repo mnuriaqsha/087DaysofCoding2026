@@ -11,7 +11,7 @@ public class Day87 {
             no [i] = hi.nextInt();
         }
         
-        System.out.print("Masukkan indeks yabg ingin diubah: ");
+        System.out.print("Masukkan indeks yang ingin diubah: ");
         int indeks = hi.nextInt();
         System.out.print("Masukkan angka baru: ");
         int baru = hi.nextInt();
